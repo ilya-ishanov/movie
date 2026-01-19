@@ -1,0 +1,85 @@
+.movieHero {
+  position: relative;
+  min-height: 460px;
+  background-size: cover;
+  background-position: top;
+  height: auto;
+}
+
+/* overlay */
+.movieHeroOverlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+.movieHeroContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 40px;
+  padding: 55px;
+  color: white;
+}
+
+.movieHeroPoster {
+  width: 250px;
+  height: 375px;
+  border-radius: 20px;
+  flex: 0 0 auto;
+}
+
+.movieHeroTitle {
+  margin: 0px;
+  padding: 0px;
+}
+
+.movieOverview {
+  max-width: 900px;
+  line-height: 23px;
+}
+
+.movieRecomend {
+  margin: 60px 0px 0px 20px;
+}
+
+@media (max-width: 900px) {
+  .movieHeroContent {
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .movieOverview {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .movieHeroContent {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .movieHeroPoster {
+    width: 180px;
+    height: 270px;
+    border-radius: 16px;
+  }
+
+  .movieHero {
+    min-height: unset;
+  }
+}
+
+@media (max-width: 420px) {
+  .movieHeroContent {
+    padding: 16px;
+  }
+
+  .movieHeroPoster {
+    width: 150px;
+    height: 225px;
+  }
+}

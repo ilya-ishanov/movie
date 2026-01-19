@@ -1,0 +1,25 @@
+.mainImg {
+    background-image: linear-gradient(rgba(0, 10, 27, 0.15), rgba(0, 10, 27, 1)),
+        url(https://www.iptvnordic.co/wp-content/uploads/2024/05/uplode01.jpg);
+    height: 470px;
+    color: white;
+    text-align: center;
+    display: flex;
+    background-position: bottom;
+    background-size: cover;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+}
+
+.mainImg p {
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 38px;
+}
+
+.mainImg span {
+    font-size: 44px;
+    font-weight: bold;
+    line-height: 48px;
+}

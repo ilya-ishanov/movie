@@ -1,0 +1,22 @@
+.movie_bg {
+  height: 400px;
+  background-image: linear-gradient(rgba(0, 10, 27, 0.30), rgba(0, 10, 27, 0.35)),
+    url('https://pixflow.net/wp-content/uploads/2022/10/Header-2.jpg');
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  /* по вертикали */
+  justify-content: center;
+}
+
+.movie_bg input {
+  border: 0px;
+  height: 45px;
+  width: 600px;
+  border-radius: 40px;
+  border: 0px;
+  font-size: 18px;
+  padding-left: 20px;
+  box-shadow: 0 2px 15px rgb(0, 0, 0)
+}

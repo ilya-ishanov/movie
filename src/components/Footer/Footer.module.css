@@ -1,0 +1,19 @@
+.footer {
+   height: 150px;
+   margin-top: 60px;
+   background-image: linear-gradient(rgba(0, 10, 27, 0.75), rgba(0, 10, 27, 0.75)),
+      url(https://avatars.mds.yandex.net/i?id=d97e9257df785b536730be6ec7942424_l-3524219-images-thumbs&n=13);
+}
+
+.menu {
+   display: flex;
+   padding: 20px;
+   justify-content: center;
+}
+
+.menu div {
+   margin-top: 25px;
+   font-size: 18px;
+   font-weight: bold;
+   padding: 20px;
+}

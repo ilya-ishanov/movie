@@ -1,0 +1,52 @@
+h2 {
+  color: #ffffff;
+  margin: 10px 0px 0px 10px;
+  padding: 0px;
+  padding-left: 15px;
+}
+
+a {
+  color: rgb(255, 255, 255);
+  text-decoration: none
+}
+
+a:hover {
+  color: rgb(226, 181, 0);
+}
+
+.menu {
+  display: flex;
+  padding: 6px;
+  height: 60px;
+
+  align-items: center;
+  font-size: 18px;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  background: rgba(0, 11, 39, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.menu-right {
+  display: flex;
+  gap: 30px;
+  margin-left: auto;
+  font-weight: 600;
+  padding-right: 15px;
+}
+
+.logo {
+  margin-left: 17px;
+  font-family: 'Montserrat';
+  font-weight: bold;
+  font-size: 26px;
+  color: #e3b900;
+  background-image: url(/src/assets/logo.svg);
+  background-repeat: no-repeat;
+  padding-left: 44px;
+  padding-top: 3px;
+}

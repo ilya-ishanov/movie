@@ -83,3 +83,15 @@
   margin-right: 14px;
   right: 0;
 }
+
+@media (max-width: 800px) {
+  .carousel_btn {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .carousel_btn {
+    display: none;
+  }
+}

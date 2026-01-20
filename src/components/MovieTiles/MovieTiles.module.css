@@ -12,7 +12,6 @@ h2 {
   color: aliceblue;
   scroll-behavior: smooth;
   scrollbar-width: none;
-  /* Firefox */
 }
 
 .container::-webkit-scrollbar {
@@ -41,4 +40,49 @@ h2 {
 .rate {
   position: relative;
   margin-bottom: 28px;
+}
+
+@media (max-width: 900px) {
+  .movie_img {
+    transition: transform 0.3s ease;
+    width: 180px;
+    border-radius: 20px;
+    border: 0px;
+  }
+
+  .title {
+    position: relative;
+    margin-top: 5px;
+    width: 220px;
+  }
+}
+
+@media (max-width: 650px) {
+  .movie_img {
+    transition: transform 0.3s ease;
+    width: 140px;
+    border-radius: 20px;
+    border: 0px;
+  }
+
+  .title {
+    position: relative;
+    margin-top: 5px;
+    width: 160px;
+  }
+}
+
+@media (max-width: 420px) {
+  .movie_img {
+    transition: transform 0.3s ease;
+    width: 120px;
+    border-radius: 14px;
+    border: 0px;
+  }
+
+  .title {
+    position: relative;
+    margin-top: 5px;
+    width: 120px;
+  }
 }

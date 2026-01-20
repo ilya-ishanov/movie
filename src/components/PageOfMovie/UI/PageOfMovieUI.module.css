@@ -65,7 +65,7 @@
   .movieHeroPoster {
     width: 180px;
     height: 270px;
-    border-radius: 16px;
+    border-radius: 18px;
   }
 
   .movieHero {
@@ -81,5 +81,6 @@
   .movieHeroPoster {
     width: 150px;
     height: 225px;
+    border-radius: 16px;
   }
 }

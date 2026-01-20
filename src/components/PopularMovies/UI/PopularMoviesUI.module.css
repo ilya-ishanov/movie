@@ -11,10 +11,8 @@
   text-align: center;
   color: aliceblue;
   overflow-x: auto;
-  /* скролл только по X */
   scroll-behavior: smooth;
   scrollbar-width: none;
-  /* Firefox */
 }
 
 .container::-webkit-scrollbar {
@@ -73,4 +71,42 @@
 
 .container div {
   position: relative
+}
+
+@media (max-width: 900px) {
+  .movie_img {
+    transition: transform 0.3s ease;
+    width: 180px;
+    border-radius: 30px;
+    padding: 10px;
+    border: 0px;
+  }
+}
+
+@media (max-width: 650px) {
+  .movie_img {
+    transition: transform 0.3s ease;
+    width: 140px;
+    border-radius: 23px;
+    padding: 10px;
+    border: 0px;
+  }
+
+    .carousel_btn {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .movie_img {
+    transition: transform 0.3s ease;
+    width: 120px;
+    border-radius: 18px;
+    padding: 10px;
+    border: 0px;
+  }
+
+    .carousel_btn {
+    display: none;
+  }
 }

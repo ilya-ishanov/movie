@@ -50,3 +50,60 @@ a:hover {
   padding-left: 44px;
   padding-top: 3px;
 }
+
+@media (max-width: 900px) {}
+
+@media (max-width: 650px) {
+  .menu {
+    display: flex;
+    /* padding: 6px; */
+    height: 90px;
+
+    align-items: center;
+    font-size: 18px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(0, 11, 39, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    flex-direction: column;
+  }
+
+  .menu-right {
+    display: flex;
+    /* gap: 30px; */
+    font-weight: 600;
+    margin-left: 0%;
+    padding-top: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .menu {
+    display: flex;
+    /* padding: 6px; */
+    height: 90px;
+
+    align-items: center;
+    font-size: 18px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(0, 11, 39, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    flex-direction: column;
+  }
+
+  .menu-right {
+    display: flex;
+    font-weight: 600;
+    margin-left: 0%;
+    padding-top: 20px;
+  }
+}

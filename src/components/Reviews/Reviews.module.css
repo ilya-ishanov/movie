@@ -1,28 +1,28 @@
 .reviewsTile {
-    margin-left: 28px;
+  margin-left: 28px;
 }
 
 .reviesWrapper {
-    color: white;
-    margin-left: 30px;
-    display: flex;
-    flex-direction: row;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-    overflow-x: auto;
-    overflow-y: hidden;
+  color: white;
+  margin-left: 30px;
+  display: flex;
+  flex-direction: row;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
 .container::-webkit-scrollbar {
-    display: none;
+  display: none;
 }
 
 .reviewsTiles {
-    width: 400px;
-    flex: 0 0 auto;
-    height: 140px;
-    background-color: rgba(24, 32, 45, 1);
-    margin: 14px;
-    padding: 24px;
-    border-radius: 20px;
+  width: 400px;
+  flex: 0 0 auto;
+  height: 140px;
+  background-color: rgba(24, 32, 45, 1);
+  margin: 14px;
+  padding: 24px;
+  border-radius: 20px;
 }

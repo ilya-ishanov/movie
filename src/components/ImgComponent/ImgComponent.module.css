@@ -1,79 +1,80 @@
 .mainImg {
-    background-image: linear-gradient(rgba(0, 10, 27, 0.15), rgba(0, 10, 27, 1)),
-        url(https://www.iptvnordic.co/wp-content/uploads/2024/05/uplode01.jpg);
-    height: 470px;
-    color: white;
-    text-align: center;
-    display: flex;
-    background-position: bottom;
-    background-size: cover;
-    flex-direction: column;
-    align-content: center;
-    justify-content: center;
+  background-image:
+    linear-gradient(rgba(0, 10, 27, 0.15), rgba(0, 10, 27, 1)),
+    url(https://www.iptvnordic.co/wp-content/uploads/2024/05/uplode01.jpg);
+  height: 470px;
+  color: white;
+  text-align: center;
+  display: flex;
+  background-position: bottom;
+  background-size: cover;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
 }
 
 .mainImg p {
-    font-size: 50px;
-    font-weight: bold;
-    line-height: 38px;
+  font-size: 50px;
+  font-weight: bold;
+  line-height: 38px;
 }
 
 .mainImg span {
-    font-size: 44px;
-    font-weight: bold;
-    line-height: 48px;
+  font-size: 44px;
+  font-weight: bold;
+  line-height: 48px;
 }
 
 @media (max-width: 900px) {
-    .mainImg {
-        height: 400px;
-    }
+  .mainImg {
+    height: 400px;
+  }
 
-    .mainImg p {
-        font-size: 40px;
-        font-weight: bold;
-        line-height: 28px;
-    }
+  .mainImg p {
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 28px;
+  }
 
-    .mainImg span {
-        font-size: 34px;
-        font-weight: bold;
-        line-height: 38px;
-    }
+  .mainImg span {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 38px;
+  }
 }
 
 @media (max-width: 650px) {
-    .mainImg {
-        height: 300px;
-    }
+  .mainImg {
+    height: 300px;
+  }
 
-    .mainImg p {
-        font-size: 30px;
-        font-weight: bold;
-        line-height: 18px;
-    }
+  .mainImg p {
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 18px;
+  }
 
-    .mainImg span {
-        font-size: 24px;
-        font-weight: bold;
-        line-height: 18px;
-    }
+  .mainImg span {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 18px;
+  }
 }
 
 @media (max-width: 420px) {
-    .mainImg {
-        height: 200px;
-    }
+  .mainImg {
+    height: 200px;
+  }
 
-    .mainImg p {
-        font-size: 20px;
-        font-weight: bold;
-        line-height: 14px;
-    }
+  .mainImg p {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 14px;
+  }
 
-    .mainImg span {
-        font-size: 16px;
-        font-weight: bold;
-        line-height: 14px;
-    }
+  .mainImg span {
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 14px;
+  }
 }

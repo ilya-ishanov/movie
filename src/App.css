@@ -7,7 +7,7 @@ h2 {
 
 a {
   color: rgb(255, 255, 255);
-  text-decoration: none
+  text-decoration: none;
 }
 
 a:hover {
@@ -51,7 +51,8 @@ a:hover {
   padding-top: 3px;
 }
 
-@media (max-width: 900px) {}
+@media (max-width: 900px) {
+}
 
 @media (max-width: 650px) {
   .menu {
